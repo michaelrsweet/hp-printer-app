@@ -1,7 +1,7 @@
 HP Printer Application Documentation
 ====================================
 
-HP Printer Application v1.3.1
+HP Printer Application v1.3.2
 Copyright 2019-2026 by Michael R Sweet
 
 `hp-printer-app` is licensed under the Apache License Version 2.0.  See the
@@ -272,7 +272,6 @@ control the server operation:
 - "-o log-file=syslog": Specifies that log entries are sent to the system log.
 - "-o log-level=LEVEL": Specifies the log level - "debug", "info", "warn",
   "error", or "fatal".
-- "-o server-hostname=HOSTNAME": Sets the network hostname to advertise.
 - "-o server-name=DNS-SD-NAME": Sets the DNS-SD name to advertise.
 - "-o server-options=OPTION[,...,OPTION]": Sets server options:
   - 'none': No options

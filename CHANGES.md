@@ -1,6 +1,13 @@
 Changes in HP Printer Application
 =================================
 
+v1.3.2 - YYYY-MM-DD
+-------------------
+
+- Dropped support for the "server-hostname" server option which tried to change
+  the system hostname with current versions of PAPPL.
+
+
 v1.3.1 - 2026-06-08
 -------------------
 
