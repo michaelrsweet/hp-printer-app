@@ -6,7 +6,7 @@
 .\" Licensed under Apache License v2.0.  See the file "LICENSE" for more
 .\" information.
 .\"
-.TH hp-printer-app 1 "hp-printer-app" "2026-06-08" "Michael R Sweet"
+.TH hp-printer-app 1 "hp-printer-app" "2026-12-04" "Michael R Sweet"
 .SH NAME
 hp-printer-app \- hp printer application
 .SH SYNOPSIS
@@ -221,12 +221,6 @@ The name "-" sends log messages to the standard error, while "syslog" sends log 
 \fB\-o log\-level=debug\fR
 Specifies the level of verbosity in the log file.
 The value "fatal" specifies log messages that cause the server to abort, while the value "debug" specifies the highest level of verbosity.
-.TP 5
-\fB\-o server\-hostname=\fIHOSTNAME\fR
-Specifies the network hostname that is advertised for the server.
-The default is the value reported by the
-.BR hostname (1)
-command.
 .TP 5
 \fB\-o server\-options=\fIOPTION[,OPTION,...]\fR
 Specifies a comma-delimited list of server options.
